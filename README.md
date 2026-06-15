@@ -31,3 +31,4 @@
 ## 참고 자료
 - BorderLayout과 GridLayout을 조합한 배치 방식 참고: https://yoo11052.tistory.com/45
 - 자바프로그래밍 강의자료
+- 오픈소스 활용하여 코드 팁을 얻었다 (ArrayList, 골드 계산 구현, 이벤트 처리)
